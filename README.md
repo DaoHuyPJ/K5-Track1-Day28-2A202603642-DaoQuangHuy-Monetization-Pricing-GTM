@@ -92,17 +92,17 @@ flowchart LR
 
 ## 1. Thông tin người nộp
 
-- Họ và tên: <!-- Điền -->
-- Mã học viên: <!-- Điền -->
-- Lớp: <!-- Điền -->
-- Bài đã chọn: <!-- Điền: "A · Trợ lý tư vấn buổi tối", "B · Harbor Docs" hoặc "C · tên sản phẩm của bạn" -->
-- Link Google Sheet (quyền xem): <!-- Điền: link ở chế độ ai có link cũng xem được; làm bằng Excel thì ghi "Không dùng Google Sheets" -->
+- Họ và tên: Đào Quang Huy
+- Mã học viên: 2A202603642
+- Lớp: AI20K K5 · Track 1
+- Bài đã chọn: A · Trợ lý tư vấn buổi tối
+- Link Google Sheet (quyền xem): Không dùng Google Sheets (làm bằng Excel)
 
 **Ba dòng trả lời nhà đầu tư** (viết ở Trạm 6, mỗi dòng một câu, có số):
 
-- Dòng 1 · Ai trả tiền, trả theo cái gì: <!-- Điền -->
-- Dòng 2 · Mỗi đơn vị có lãi không: <!-- Điền: con số chứng minh -->
-- Dòng 3 · Gặp khách ở đâu, vì sao họ tin: <!-- Điền -->
+- Dòng 1 · Ai trả tiền, trả theo cái gì: Chủ trung tâm tiếng Anh trả từ túi nhân sự (thay 18 triệu/tháng lương 2 tư vấn viên ca tối), tính 5.800đ cho mỗi hội thoại trợ lý tự trả lời xong, ca chuyển người không tính tiền.
+- Dòng 2 · Mỗi đơn vị có lãi không: Có: mỗi hội thoại hoàn thành tốn 1.821đ (đủ API, retry, hạ tầng, QA, chia cho 2.100 cuộc xong), bán 5.800đ, biên lãi gộp 68,6%, vẫn trên 60% khi containment còn từ 54,9% trở lên (eval hiện tại 70%).
+- Dòng 3 · Gặp khách ở đâu, vì sao họ tin: Partner-led qua EduManager (1.200 trung tâm, chủ trung tâm xem báo cáo tuyển sinh ở đó), vì khách 468 USD/tháng nằm trong vùng chết; họ tin vì trợ lý chỉ trả lời từ bảng giá của trung tâm, dữ liệu không dùng để huấn luyện, và lịch học thử luôn ghi về hệ thống của họ.
 
 | Phần | Ở đâu |
 |---|---|
@@ -115,9 +115,9 @@ flowchart LR
 
 Đưa ONE-PAGER cho một bạn khác đọc 2 phút. Bạn ấy phải trả lời được, không hỏi lại quá 3 câu: bạn bán gì, cho ai, tính tiền theo đơn vị nào; mỗi đơn vị có lãi không, con số nào chứng minh; gặp khách ở đâu, vì sao kênh đó.
 
-- Người đọc: <!-- Điền: tên hoặc "bạn cùng lớp" -->
-- Trả lời được 3 câu mà không hỏi lại quá 3 câu: <!-- Điền: Có / Không -->
+- Người đọc: Vũ Văn Chủ (bạn cùng lớp)
+- Trả lời được 3 câu mà không hỏi lại quá 3 câu: Có
 
 | Câu bạn đọc hỏi lại | Bạn đã sửa gì trên ONE-PAGER |
 |---|---|
-| <!-- Điền --> | |
+| "Hội thoại hoàn thành là sao?" | Ô 2, dòng Value metric: viết rõ định nghĩa ngay trên trang ("trợ lý tự trả lời xong, không phải chuyển tư vấn viên, phụ huynh không hỏi lại trong 24h; ca chuyển người không tính tiền") và đưa giá 5.800đ vào cùng câu, để người đọc thấy ngay mình tính tiền cái gì |
